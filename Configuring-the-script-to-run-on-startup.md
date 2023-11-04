@@ -5,7 +5,7 @@ Let's assume that the script was saved to `/home/pi/macro_keyboard/macro_keypad.
 First, create a new file under `/lib/systemd/system/`:
 
 ```console
-$ nano /lib/systemd/system/macro_keyboard.service`
+$ nano /lib/systemd/system/macro_keyboard.service
 ```
 
 Edit the following contents, and save:
