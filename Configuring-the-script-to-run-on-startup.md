@@ -23,4 +23,4 @@ ExecStart=/usr/bin/python3 /home/pi/macro_keyboard/macro_keypad.py run -d /dev/i
 WantedBy=multi-user.target
 ```
 
-You can start the service with `sudo systemctl start macro_keyboard.service`, restart it with `sudo systemctl restart macro_keyboard.service` and check the status with `sudo systemctl status macro_keyboard.service`.
+You can start the service with `sudo systemctl start macro_keyboard.service`, enable it to start on boot with `sudo systemctl enable macro_keyboard.service`, restart it with `sudo systemctl restart macro_keyboard.service` and check the status with `sudo systemctl status macro_keyboard.service`.
